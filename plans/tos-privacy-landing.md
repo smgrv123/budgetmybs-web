@@ -50,11 +50,11 @@ The home route (`/`): a hero section with the BudgetMyBS name/tagline, 2-3 short
 
 ### Acceptance criteria
 
-- [ ] `/` renders the app name, a one-line tagline, and 2-3 factual feature bullets.
-- [ ] The CTA area shows a clearly non-interactive "coming soon" state — no link, button-to-nowhere, QR code, or email input.
-- [ ] No Create Next App default content, default SVGs, or placeholder copy remain anywhere in the project.
-- [ ] Header/footer nav to Privacy and Terms both work from the landing page.
-- [ ] `next build` and lint remain clean after this phase's changes.
+- [x] `/` renders the app name, a one-line tagline, and 2-3 factual feature bullets.
+- [x] The CTA area shows a clearly non-interactive "coming soon" state — no link, button-to-nowhere, QR code, or email input.
+- [x] No Create Next App default content, default SVGs, or placeholder copy remain anywhere in the project.
+- [x] Header/footer nav to Privacy and Terms both work from the landing page.
+- [x] `next build` and lint remain clean after this phase's changes.
 
 ---
 
@@ -68,12 +68,12 @@ The `/privacy` route, containing the full set of disclosures verified against th
 
 ### Acceptance criteria
 
-- [ ] `/privacy` is reachable and covers every disclosure item listed above.
-- [ ] Links to `https://www.splitwise.com/privacy` and `https://ai.google.dev/gemini-api/terms` are present and correct.
-- [ ] The policy explicitly states no analytics/crash-reporting SDK is currently used.
-- [ ] The policy includes baseline GDPR/CCPA-oriented rights language (access, deletion, no sale of data).
-- [ ] Contact email `sumritgrover25@gmail.com` and a "last updated" date are both visible on the page.
-- [ ] `next build` and lint remain clean after this phase's changes.
+- [x] `/privacy` is reachable and covers every disclosure item listed above.
+- [x] Links to `https://www.splitwise.com/privacy` and `https://ai.google.dev/gemini-api/terms` are present and correct.
+- [x] The policy explicitly states no analytics/crash-reporting SDK is currently used.
+- [x] The policy includes baseline GDPR/CCPA-oriented rights language (access, deletion, no sale of data).
+- [x] Contact email `sumritgrover25@gmail.com` and a "last updated" date are both visible on the page.
+- [x] `next build` and lint remain clean after this phase's changes.
 
 ---
 
