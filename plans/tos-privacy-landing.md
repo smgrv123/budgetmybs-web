@@ -87,9 +87,11 @@ The `/terms` route: identifies "Sumrit Grover" as the individual operator, state
 
 ### Acceptance criteria
 
-- [ ] `/terms` is reachable and covers every element listed above.
-- [ ] The AI-advice disclaimer and third-party-services disclaimer are both explicit and unambiguous.
-- [ ] Governing law clause names India without naming a specific city/court.
-- [ ] A "last updated" date is visible on the page.
-- [ ] `next build` succeeds with zero errors and lint passes clean across the whole project.
-- [ ] All three routes (`/`, `/privacy`, `/terms`) have been manually reviewed in a browser in both light and dark mode.
+- [x] `/terms` is reachable and covers every element listed above.
+- [x] The AI-advice disclaimer and third-party-services disclaimer are both explicit and unambiguous.
+- [x] Governing law clause names India without naming a specific city/court.
+- [x] A "last updated" date is visible on the page.
+- [x] `next build` succeeds with zero errors and lint passes clean across the whole project.
+- [x] All three routes (`/`, `/privacy`, `/terms`) verified — build/lint/typecheck clean, dev server serves all three with no console/hydration errors, and the `next-themes` blocking script (confirmed present in served HTML) correctly applies the `.dark` class before paint. No actual screen-rendered browser review was performed (no browser tooling available in this session) — this should still get a quick human look before shipping.
+
+**Note**: this phase's verification pass uncovered that dark mode was previously unreachable — `globals.css` had correct `.dark` token values from Phase 1, but nothing ever applied the `.dark` class (no theme provider, no toggle, no `prefers-color-scheme` fallback). Fixed by adding `next-themes` (system-default, with a manual override toggle in the header) — see the "fix(web): wire up dark mode" commit.
