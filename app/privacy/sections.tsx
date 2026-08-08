@@ -161,8 +161,50 @@ export const privacySections: PrivacySection[] = [
     ),
   },
   {
-    id: 'contact',
+    id: 'india-dpdp-act',
     rank: 7,
+    enabled: true,
+    title: 'For Users in India (Digital Personal Data Protection Act)',
+    content: (
+      <>
+        <p className="leading-7">
+          BudgetMyBS is operated by an individual developer based in India, so this section adds disclosures relevant
+          under India&rsquo;s Digital Personal Data Protection Act, 2023 (&ldquo;DPDP Act&rdquo;) for users in India,
+          alongside the disclosures already given elsewhere on this page.
+        </p>
+        <p className="leading-7">
+          Under the DPDP Act, Sumrit Grover acts as the &ldquo;Data Fiduciary&rdquo; for personal data shared with the
+          optional third-party integrations described above (Splitwise and Google Gemini). BudgetMyBS itself does not
+          act as a fiduciary over your core budgeting data, since that data is stored only locally on your device and is
+          never transmitted to or processed by us.
+        </p>
+        <p className="leading-7">
+          This Privacy Policy is intended to serve as the itemized notice of what data is collected or shared and why,
+          as described in the sections above. Choosing to connect Splitwise or use the AI chat features is an
+          affirmative, opt-in action that constitutes your consent to that specific data sharing for that specific
+          purpose &mdash; you can withdraw this consent at any time by disconnecting Splitwise or simply not using the
+          AI chat features.
+        </p>
+        <p className="leading-7">
+          As a &ldquo;Data Principal&rdquo; under the DPDP Act, you have the right to seek information about how your
+          personal data is processed, request correction or erasure of it, and raise a grievance about how it&rsquo;s
+          handled. You can do any of this by contacting us &mdash; see Contact Us below.
+        </p>
+        <p className="leading-7">
+          Because your core financial data never leaves your device and BudgetMyBS operates no server that stores it,
+          the practical scope of any BudgetMyBS-side data breach is limited. Any breach at Splitwise or Google would be
+          governed by their own breach-notification obligations, not ours.
+        </p>
+        <p className="leading-7">
+          To be plain about it: this section is a good-faith disclosure reflecting how the app actually works, not a
+          substitute for professional legal advice, and it has not been certified by a lawyer as fully DPDP-compliant.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'contact',
+    rank: 8,
     enabled: true,
     title: 'Contact Us',
     content: (
