@@ -30,13 +30,13 @@ By the end of this phase, every route (even a placeholder home page) should rend
 
 ### Acceptance criteria
 
-- [ ] `next build` succeeds and produces a static `out/` export with no errors.
-- [ ] `next.config.ts` has `output: 'export'` and `images.unoptimized: true`.
-- [ ] Every page renders a shared header (with Home/Privacy/Terms nav) and footer (with Privacy/Terms links).
-- [ ] Light and dark mode both reflect the `budgetmybs` app's actual color palette (primary `#4F6BED`/`#7B93FF`, matching backgrounds/borders/destructive), not shadcn's default grayscale theme.
-- [ ] Typography uses the system-font stack (matching the app's web font choice), not Geist or any other custom webfont.
-- [ ] No unmodified default app icon or logo asset is used anywhere on the site.
-- [ ] Root layout metadata includes `metadataBase` set to `https://budgetmybs.sumritgrover.com` and a title template ending in "— BudgetMyBS".
+- [x] `next build` succeeds and produces a static `out/` export with no errors.
+- [x] `next.config.ts` has `output: 'export'` and `images.unoptimized: true`.
+- [x] Every page renders a shared header (with Home/Privacy/Terms nav) and footer (with Privacy/Terms links).
+- [x] Light and dark mode both reflect the `budgetmybs` app's actual color palette (primary `#4F6BED`/`#7B93FF`, matching backgrounds/borders/destructive), not shadcn's default grayscale theme.
+- [x] Typography uses the system-font stack (matching the app's web font choice), not Geist or any other custom webfont.
+- [x] No unmodified default app icon or logo asset is used anywhere on the site.
+- [x] Root layout metadata includes `metadataBase` set to `https://budgetmybs.sumritgrover.com` and a title template ending in "— BudgetMyBS".
 
 ---
 
